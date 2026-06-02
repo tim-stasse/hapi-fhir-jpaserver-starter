@@ -12,6 +12,7 @@ backend:
     pullPolicy: IfNotPresent
 
 route:
+  enabled: true
   termination: edge
 
 connection:

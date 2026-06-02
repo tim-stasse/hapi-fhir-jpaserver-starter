@@ -1,3 +1,4 @@
+{{- if .Values.route.enabled }}
 ---
 apiVersion: route.openshift.io/v1
 kind: Route
@@ -12,3 +13,4 @@ spec:
     targetPort: 8080
   tls:
     termination: {{ .Values.route.edge }}
+{{- end }}
